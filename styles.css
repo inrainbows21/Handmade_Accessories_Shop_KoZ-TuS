@@ -1,0 +1,92 @@
+body{
+    background-color:rgb(213, 243, 255);
+    text-align: center;
+}
+h1{
+    font-family: "Garamond";
+    color:rgb(0, 50, 116);
+    font-size: 90px;
+}
+img{
+    width:200px;
+    height:auto;
+
+}
+.header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.logo {
+    position: absolute;
+    left: 25px;               /* отступ от левого края */
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+input[type=text],
+select,
+textarea {
+  width: 75%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+input[type=submit] {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+input[type=submit]:hover {
+  background-color: #45a049;
+  
+}
+.b{
+    text-align: center;
+    box-sizing: border-box;
+    display:block;
+    width:100%;
+}
+
+table,tr,td{
+    border: 2px solid rgb(241, 254, 62);
+    padding: 2px;
+    font-family: "Copperplate";
+    margin-left: auto;
+    margin-right: auto;
+}
+.button{
+    background-color:#4CAF50;
+    color: white;
+    text-align: center;
+}
+.mine th{
+    color: rgb(255, 191, 0);
+    font-family: "Courier New", monospace;
+    text-align: center;
+    text-shadow: 1px 1px 2px green;
+}
+.mine{
+    background-color:rgb(88, 75, 52);
+    font-family: "Courier New", monospace;
+    color: rgb(255, 191, 0);
+    font-size: 18px;
+    text-shadow: 1px 1px 2px green;
+
+}
+.mine table{
+    margin-left: auto;
+    margin-right: auto;
+    border:2px solid rgb(255, 191, 0);
+}
